@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { useI18n } from './i18n';
 
-export const APK_URL = 'https://github.com/salimman2027/nq-cleaning/releases/download/app-latest/faz3tak.apk';
+import { CUSTOMER_APK as APK_URL } from './AppDownload';
 
 /** Shown only to visitors on an Android phone, and never inside the installed app itself. */
 export function AndroidBanner() {

@@ -7,6 +7,7 @@ import { useI18n } from '../i18n';
 import { Button, ErrorBox, Field, Input, PasswordInput } from '../ui';
 import { Remember } from '../Remember';
 import { RobotFace } from '../RobotFace';
+import { AppDownload } from '../AppDownload';
 
 export default function Login() {
   const { login } = useAuth();
@@ -78,6 +79,7 @@ export default function Login() {
         <Button type="submit" disabled={busy} className="w-full">{busy ? t('loading') : mode === 'phone' ? (sent ? t('verify') : t('sendCode')) : t('login')}</Button>
         {phoneLogin && <button type="button" onClick={() => { setMode(mode === 'email' ? 'phone' : 'email'); setSent(false); setError(''); }} className="w-full text-sm text-cyan-700 dark:text-cyan-400">{mode === 'email' ? t('signInPhone') : t('signInEmail')}</button>}
         <button type="button" onClick={toggle} className="w-full text-sm text-slate-500">{t('lang')}</button>
+        <AppDownload compact />
       </form>
       </div>
     </div>

@@ -5,6 +5,7 @@ import { useAuth } from '../auth';
 import { useShop } from '../shop';
 import { LogoMark } from '../Logo';
 import { AndroidBanner } from '../AndroidBanner';
+import { AppDownload } from '../AppDownload';
 import { ZoomControl } from '../ui';
 import { useI18n } from '../i18n';
 import { SectorIcon } from '../sectorIcons';
@@ -168,6 +169,7 @@ export default function Home() {
           </div>
           </div>
         )}
+        <div className="mt-10"><AppDownload /></div>
       </div>
     </PublicShell>
   );
